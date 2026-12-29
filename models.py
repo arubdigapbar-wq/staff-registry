@@ -1,4 +1,5 @@
 class Employee:
+    """Қызметкердің аты, жалақысы және еңбек өтілі."""
     def __init__(self, name, salary, years):
         if not name.strip():
             raise ValueError("Аты бос болмауы керек")
